@@ -3,5 +3,10 @@
     "name": "Youtube",
     "url": "https://www.youtube.com",
     "description": "stremer de videos"
+  },
+  {
+    "name": "Netflix",
+    "url": "https://www.netflix.com",
+    "description": "Filmes e muito mais"
   }
 ]
